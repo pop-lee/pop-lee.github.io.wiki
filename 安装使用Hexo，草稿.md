@@ -11,3 +11,9 @@ https://pages.github.com/
 
 ### 管理博客界面
 https://github.com/jaredly/hexo-admin
+
+#### 安装
+在项目所在的目录执行`npm install --save hexo-admin`,  
+用yarn就是 `yarn add hexo-admin`，
+然后`hexo server d`之后，访问
+http://localhost:4000/admin就可以了
